@@ -29,3 +29,5 @@ _**type="question"**_
 ### edges-metaData-judge `array`
 * conditionId `int`
 * conditionRes `boolean`
+
+[workFlow Json](https://github.com/zuston/MIP-Searching/blob/master/src/main/java/workflow/workflow.json)
