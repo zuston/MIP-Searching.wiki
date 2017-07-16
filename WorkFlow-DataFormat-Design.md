@@ -21,6 +21,11 @@ _**type="question"**_
 ***
 
 ## edges
-* source int
-* target int
-* type string
+* source `int`
+* target `int`
+* type `string`
+* metaData `json`
+
+### edges-metaData-judge `array`
+* conditionId `int`
+* conditionRes `boolean`
