@@ -19,9 +19,9 @@ _**type="action"**_
 ### nodes-metaData-array
 _**type="question"**_
 * conditionId `int`
-* conditionType `string` 
-* condition `string`
-* conditionValue `any`
+* conditionType `string<包含简单循环和文件是否存在判断>` 
+* condition `string<针对于简单循环和步长等>`
+* conditionValue `any<针对于简单循环的判断条件>`
 * conditionLabel `string`
 
 ***
