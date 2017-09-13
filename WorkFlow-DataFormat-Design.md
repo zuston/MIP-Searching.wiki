@@ -13,8 +13,9 @@ edges 节点连接两个模块之间的计算，依旧同上分为两种类型�
 * metaData `json`
 ### nodes-metaData-json
 _**type="action"**_
-* outputPath `string`
-* calculateParam `any`
+* outputPath `Array<String>`
+* inputPath `Array<String>`
+* inputParam `Array<String>`
 ### nodes-metaData-array
 _**type="question"**_
 * conditionId `int`
